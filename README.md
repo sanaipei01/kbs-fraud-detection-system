@@ -1,28 +1,28 @@
-# ?? Fraud Detection System (KBS)
+# fraud Detection System (KBS)
 
-## ?? Overview
+## Overview
 This project is a **Knowledge-Based System (KBS)** that detects potentially fraudulent transactions using rule-based reasoning.
 
 ---
 
-## ?? How It Works
+## How It Works
 The system takes:
 - Transaction amount  
 - Location (usual/unusual)  
 - Time (day/night)  
 
-It applies IF–THEN rules to determine fraud risk.
+It applies IFâ€“THEN rules to determine fraud risk.
 
 ---
 
-## ?? Features
+## Features
 - Rule-based decision system  
 - Fraud risk classification (Low, Medium, High)  
 - Explanation of decisions  
 
 ---
 
-## ?? Example
+## Example
 
 Input:
 Amount: 150000  
@@ -35,7 +35,7 @@ Reason: Large transaction in unusual location
 
 ---
 
-## ?? KBS Concepts Used
+## KBS Concepts Used
 - Knowledge Base (rules)  
 - Inference Engine  
 - Rule-Based System  
@@ -43,11 +43,9 @@ Reason: Large transaction in unusual location
 
 ---
 
-## ?? How to Run
+##  How to Run
 
 python main.py
 
 ---
 
-## ????? Author
-Sanaipei Tenkes
